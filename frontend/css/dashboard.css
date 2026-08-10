@@ -28,12 +28,12 @@ header {
 }
 
 .warp-color {
-    background-color: #1d1d1d;
+    background-color: #202020;
     padding-top: 40px;
 }
 
 nav {
-    background-color: #353535;
+    background-color: #202020;
     backdrop-filter: blur(10px);
     border-bottom: 1px solid rgb(129, 129, 129);
 }
@@ -675,4 +675,217 @@ nav .warp {
 
     transform: translateY(-3px) scale(1.1);
     transition: 300ms;
+}
+
+@media (max-width: 1400px) {}
+
+/* TABLATE */
+@media (max-width: 992px) {
+    .header-name {
+        margin-left: 10px;
+        font-size: 20px;
+    }
+
+    .link ul {
+        margin-right: 10px;
+    }
+
+    .student-box {
+
+        margin: 20px 20px;
+        height: 380px;
+    }
+
+    .student-details input {
+        display: flex;
+        justify-content: center;
+        margin: 20px 50px;
+        padding: 10px 50px;
+        text-align: center;
+    }
+
+    .student-details input:hover {
+        margin: 20px 50px;
+        padding: 10px 50px;
+        text-align: center;
+    }
+
+    .student-btn {
+        gap: 90px;
+    }
+
+    .faculty-box {
+
+        margin: 20px 20px;
+        height: 380px;
+    }
+
+    .faculty-details input {
+        display: flex;
+        justify-content: center;
+        margin: 20px 50px;
+        padding: 10px 50px;
+        text-align: center;
+    }
+
+    .faculty-details input:hover {
+        margin: 20px 50px;
+        padding: 10px 50px;
+        text-align: center;
+    }
+
+    .faculty-btn {
+        gap: 90px;
+    }
+
+    .course-box {
+
+        margin: 20px 20px;
+        height: 380px;
+    }
+
+    .course-details input {
+        display: flex;
+        justify-content: center;
+        margin: 20px 50px;
+        padding: 10px 50px;
+        text-align: center;
+    }
+
+    .course-details input:hover {
+        margin: 20px 50px;
+        padding: 10px 50px;
+        text-align: center;
+    }
+
+    .enrollment-box {
+
+        margin: 20px 20px;
+        height: 380px;
+    }
+
+    .enrollment-details input {
+        display: flex;
+        justify-content: center;
+        margin: 20px 50px;
+        padding: 10px 50px;
+        text-align: center;
+    }
+
+    .enrollment-details input:hover {
+        margin: 20px 50px;
+        padding: 10px 50px;
+        text-align: center;
+    }
+
+    .border-bottom {
+        margin-top: 60px;
+        border-bottom: 1px solid rgb(116, 115, 115);
+    }
+}
+
+/* Small Phones */
+@media (max-width: 480px) {
+
+    .header-name {
+        margin-left: 10px;
+        font-size: 20px;
+    }
+
+    .link ul {
+        margin-right: 10px;
+    }
+
+    .student-box {
+
+        margin: 20px 20px;
+        height: 380px;
+    }
+
+    .student-details input {
+        display: flex;
+        justify-content: center;
+        margin: 20px 50px;
+        padding: 10px 0px;
+        text-align: center;
+    }
+
+    .student-details input:hover {
+        margin: 20px 50px;
+        padding: 10px 0px;
+        text-align: center;
+    }
+
+    .student-btn {
+        gap: 20px;
+    }
+
+    .faculty-box {
+
+        margin: 20px 20px;
+        height: 380px;
+    }
+
+    .faculty-details input {
+        display: flex;
+        justify-content: center;
+        margin: 20px 50px;
+        padding: 10px 0px;
+        text-align: center;
+    }
+
+    .faculty-details input:hover {
+        margin: 20px 50px;
+        padding: 10px 0px;
+        text-align: center;
+    }
+
+    .faculty-btn {
+        gap: 20px;
+    }
+
+    .course-box {
+
+        margin: 20px 20px;
+        height: 380px;
+    }
+
+    .course-details input {
+        display: flex;
+        justify-content: center;
+        margin: 20px 50px;
+        padding: 10px 0px;
+        text-align: center;
+    }
+
+    .course-details input:hover {
+        margin: 20px 50px;
+        padding: 10px 0px;
+        text-align: center;
+    }
+
+    .enrollment-box {
+
+        margin: 20px 20px;
+        height: 380px;
+    }
+
+    .enrollment-details input {
+        display: flex;
+        justify-content: center;
+        margin: 20px 50px;
+        padding: 10px 0px;
+        text-align: center;
+    }
+
+    .enrollment-details input:hover {
+        margin: 20px 50px;
+        padding: 10px 0px;
+        text-align: center;
+    }
+
+    .border-bottom {
+        margin-top: 60px;
+        border-bottom: 1px solid rgb(116, 115, 115);
+    }
 }
