@@ -1,0 +1,6 @@
+node_modules/
+dist/
+*.local
+
+# The root .gitignore ignores lib/ for Python; this is our source code.
+!src/lib/

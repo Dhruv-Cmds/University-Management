@@ -4,7 +4,8 @@ docker/mysql-data/
 *.pid
 *.log
 __pycache__/
-node_modules/
+**/node_modules/
+frontend/dist/
 .env
 *.sock
 docker/databases/

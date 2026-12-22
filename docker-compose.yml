@@ -16,6 +16,19 @@ services:
     networks:
       - shared-network
 
+  ums-frontend:
+    container_name: ums-frontend
+    build:
+      context: .
+      dockerfile: docker/frontend.Dockerfile
+    ports:
+      - "5174:80"
+    depends_on:
+      - ums-api
+    restart: always
+    networks:
+      - shared-network
+
 networks:
   shared-network:
     external: true

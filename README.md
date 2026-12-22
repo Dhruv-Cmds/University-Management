@@ -2,7 +2,7 @@
 
 A full-stack **University Management System** built with **FastAPI**, **MySQL**, and **Docker**, featuring JWT authentication, role-based access control, async database operations, load testing, and VPS production deployment.
 
-The project includes a lightweight frontend dashboard built with **HTML/CSS/JavaScript** for testing and interacting with the API.
+The project includes a frontend dashboard built with **React (JSX)** and **Tailwind CSS**, connected to the API.
 
 
 ---
@@ -57,22 +57,43 @@ https://ums.dhruvcore.com/
 
 # 🌐 Frontend Dashboard
 
-A simple frontend dashboard is included using:
+The dashboard lives in `frontend/` and uses:
 
-* HTML
-* CSS
-* JavaScript
+* React (JSX)
+* Tailwind CSS
+* Vite
 
 ## Frontend Features
 
-* Signup & Login
-* Create Courses
-* Create Students
-* Create Faculty
-* Create Enrollments
-* JWT Protected API Calls
+* Signup, login and sign out
+* Overview with record counts and students per course
+* List, search, create and delete students, faculty, courses and enrollments
+* Actions shown according to the signed-in role
+* Responsive layout for phones and desktops
 
-> This frontend is a basic API interaction dashboard, not a production UI.
+## Run the Frontend
+
+Start the API on port `8002` first, then:
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+Open `http://localhost:5173`. Requests to `/api` are forwarded to `http://127.0.0.1:8002`.
+Set `API_PROXY_TARGET` to forward them somewhere else.
+
+## Build for Production
+
+```bash
+cd frontend
+npm ci
+npm run build
+```
+
+Serve `frontend/dist` with Nginx, with `/api/` proxied to the FastAPI container
+(the `/api` prefix is removed). To call an API on another URL, set `VITE_API_URL` when building.
 
 ---
 
@@ -187,6 +208,7 @@ docker compose up --build
 
 | Service     | Port   |
 | ----------- | ------ |
+| Frontend    | `5174` |
 | FastAPI API | `8002` |
 | MySQL       | `3009` |
 
@@ -235,7 +257,7 @@ This project is deployed on a Linux VPS using Docker, Nginx, HTTPS, and a produc
 
 ### Frontend
 
-* HTML/CSS/JavaScript dashboard
+* React + Tailwind CSS dashboard, built with Vite
 * Served behind Nginx
 * Connected to protected backend APIs using JWT
 
@@ -541,7 +563,6 @@ docker
 
 # 📌 Future Improvements
 
-* React frontend migration
 * Admin analytics dashboard
 * Email notifications
 * Refresh tokens
